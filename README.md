@@ -59,14 +59,14 @@ Add to your MCP config (for Antigravity: `~/.gemini/config/mcp_config.json`):
 
 > **Using Dida365 (滴答清單)?** Also add `"TICKTICK_BASE_URL": "https://api.dida365.com/open/v1"` inside `"env"`.
 
-### Option 3: Run via `npx` (if published to npm)
+### Option 3: Run via `npx`
 
 ```json
 {
   "mcpServers": {
     "ticktick": {
       "command": "npx",
-      "args": ["-y", "ticktick-mcp"],
+      "args": ["-y", "@oceanchen/ticktick-mcp"],
       "env": {
         "TICKTICK_ACCESS_TOKEN": "YOUR_ACCESS_TOKEN_HERE"
       }

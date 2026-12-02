@@ -1,11 +1,22 @@
 {
-  "name": "ticktick-mcp",
+  "name": "@oceanchen/ticktick-mcp",
   "version": "0.1.0",
   "description": "Model Context Protocol (MCP) server for TickTick Open API v1 — manage tasks and projects from any MCP client.",
   "type": "module",
   "main": "dist/index.js",
   "bin": {
     "ticktick-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "plugin.json",
+    "mcp_config.json",
+    "skills"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ChanChunSong/ticktick-mcp.git"
   },
   "scripts": {
     "build": "tsc",
