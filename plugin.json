@@ -1,0 +1,12 @@
+{
+  "name": "ticktick",
+  "displayName": "TickTick",
+  "version": "0.1.0",
+  "description": "Manage TickTick (and Dida365) tasks and projects directly from chat via the TickTick Open API v1 MCP server.",
+  "repository": "https://github.com/ChanChunSong/ticktick-mcp",
+  "suggestedPrompts": [
+    "List my TickTick projects and today's tasks",
+    "Add a high-priority task to my TickTick inbox for tomorrow",
+    "Mark my completed tasks as done in TickTick"
+  ]
+}

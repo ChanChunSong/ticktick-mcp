@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "ticktick": {
+      "command": "node",
+      "args": ["dist/index.js"],
+      "env": {
+        "TICKTICK_ACCESS_TOKEN": "${TICKTICK_ACCESS_TOKEN}"
+      }
+    }
+  }
+}
